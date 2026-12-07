@@ -1,0 +1,22 @@
+{
+  "account_type": "trader",
+  "pods": [
+   {
+    "pod_id": "P-1",
+    "alpha": 0.7,
+    "hvar": 1000,
+    "svar": 1400,
+    "vum": 50,
+    "tlc": 70,
+    "som": 1300,
+    "market_risk": 900,
+    "raw_margin_reported": 1240.00,
+    "maintenance_reported": 1300.00,
+    "initial_reported": 1430.00,
+    "long_option_value": 5000,
+    "positions": [{"kind": "short_option", "style": "equity"}],
+    "product_groups": [{"id": "g1", "market_risk": 500}, {"id": "g2", "market_risk": 300}],
+    "implied_offset_reported": 100
+   }
+  ]
+}
